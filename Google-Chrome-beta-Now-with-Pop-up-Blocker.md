@@ -1,5 +1,6 @@
 
 Chrome 64 beta allows [Google Chrome](https://news4c.com/google-chrome-will-automatically-prevent-tab-under-behaviour/) users to experience the changes for the very first time. The latest update came with plenty updates that are meant to enhance the online experience. Let us talk about the latest Chrome additions and see what each one has to offer.
+
 **Features brought by the latest update**
 
 Pop-ups can be one a real inconvenience and in this update Google Chrome finally focused on them.  The pop-up blocker has now been enhanced so that websites cannot use false download buttons or transparent overlays in order to show a pop-up or redirect users to a new tab. 
