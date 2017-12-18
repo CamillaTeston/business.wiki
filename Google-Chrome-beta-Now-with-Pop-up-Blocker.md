@@ -1,3 +1,5 @@
+![](https://i1.wp.com/www.xanjero.com/wp-content/uploads/2017/12/Google-Chrome-64-pop-up-blocker.jpg?resize=720%2C445)
+
 
 Chrome 64 beta allows [Google Chrome](https://news4c.com/google-chrome-will-automatically-prevent-tab-under-behaviour/) users to experience the changes for the very first time. The latest update came with plenty updates that are meant to enhance the online experience. Let us talk about the latest Chrome additions and see what each one has to offer.
 
